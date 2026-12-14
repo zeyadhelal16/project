@@ -2,6 +2,13 @@
 
 A clean, professional, frontend-only Task Management web application built for a university practical project. The app lets users manage daily tasks and is prepared for a GitHub Actions CI/CD pipeline (test → build → deploy) that you can implement yourself.
 
+#Team Members:
+
+- Zeyad Ahmed Helal
+- Mohamed Wael Mohamed Zaki
+- Abderahman Gad
+- Amr Ahmed AbdElsatar 
+
 ## Features
 
 - Add new tasks
